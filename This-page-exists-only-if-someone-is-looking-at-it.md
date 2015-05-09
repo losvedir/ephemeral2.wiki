@@ -80,3 +80,5 @@ At a high level, this is what happens:
   and play around with it yourself!
 
   And a big thanks to the friendly folks on the #elixir-lang IRC channel who have been very helpful in building this.
+
+  A (more) permament version of this content [can be found here](https://github.com/losvedir/ephemeral2/wiki/This-page-exists-only-if-someone-is-looking-at-it)
